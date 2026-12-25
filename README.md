@@ -1,30 +1,24 @@
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&color=0:0d1117,100:161b22&height=200&section=header&text=Hi%2C%20I%27m%20Ramani%20S&fontSize=50&fontColor=58a6ff&animation=fadeIn&fontAlignY=42&desc=I%20build%20AI%20that%20people%20can%20check%20and%20trust&descSize=19&descAlignY=68" alt="Hi, I'm Ramani S. I build AI that people can check and trust."/>
+
+## About me
+
+I'm a final-year **Computer Science student** at Sri Sairam Engineering College, Chennai, working across **AI and full stack development**.
+
+- 🔬 Building **healthcare AI**, including skin lesion classification
+- 🤝 Designing AI with **human review** built in
+- 👑 Leading **85+ members** as IEEE Reliability Society Chairperson
+- 🎯 Open to **2027 graduate roles**
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:07111f,50:0f4c75,100:2ee6d6&height=260&section=header&text=RAMANI%20S&fontSize=72&fontColor=2ee6d6&stroke=ffffff&strokeWidth=1&animation=twinkling&desc=AI%20%2B%20Full%20Stack%20Developer&descSize=20&descAlignY=72" alt="Ramani S, AI and Full Stack Developer"/>
+![Internships 3](https://img.shields.io/badge/Internships-3-58a6ff?style=for-the-badge&labelColor=0d1117) ![CGPA 8.53](https://img.shields.io/badge/CGPA-8.53-3fb950?style=for-the-badge&labelColor=0d1117) ![IEEE Best Volunteer 2025](https://img.shields.io/badge/IEEE-Best%20Volunteer%202025-d29922?style=for-the-badge&labelColor=0d1117&logo=ieee&logoColor=white)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=900&color=2EE6D6&width=800&height=50&vCenter=true&center=true&lines=%3E+scanning+profile...;%3E+focus%3A+Healthcare+AI;%3E+3+internships%3A+AI+%2B+Full+Stack;%3E+IEEE+Reliability+Society+Chairperson;%3E+open+to+2027+graduate+roles" alt="Healthcare AI, 3 internships, IEEE Reliability Society Chairperson, open to 2027 graduate roles"/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-07111f?style=for-the-badge&logo=linkedin&logoColor=2ee6d6)](https://www.linkedin.com/in/ramani-s-149579282)
-[![Email](https://img.shields.io/badge/Email%20me-07111f?style=for-the-badge&logo=gmail&logoColor=2ee6d6)](mailto:ramani04122005@gmail.com)
-[![Repositories](https://img.shields.io/badge/Repositories-07111f?style=for-the-badge&logo=github&logoColor=2ee6d6)](https://github.com/Ramani04440?tab=repositories)
-
-| **3** | **8.53** | **85+** | **2027** |
-|:---:|:---:|:---:|:---:|
-| Internships | CGPA | Members led | Graduating |
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ramani-s-149579282)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ramani04122005@gmail.com)
 
 </div>
 
 ---
-
-```text
-┌─ PROFILE SCAN ────────────────────────────────────────────┐
-│  Subject    : Ramani S, Chennai                           │
-│  Education  : B.E. CSE, Sri Sairam Engineering College    │
-│  Focus      : Healthcare AI · Generative AI · Full Stack  │
-│  Approach   : AI proposes, humans verify                  │
-│  Award      : IEEE Best Student Volunteer 2025            │
-└───────────────────────────────────────────────────────────┘
-```
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=900&color=2EE6D6&width=600&height=45&vCenter=true&center=false&lines=%F0%9F%94%AC+Case+Files" alt="🔬 Case Files"/>
 
